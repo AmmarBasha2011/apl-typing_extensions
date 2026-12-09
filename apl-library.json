@@ -1,20 +1,20 @@
 {
-  "name": "typing_extensions",
-  "package": "typing_extensions",
-  "version": "1.0.0",
-  "title": "مكتبة typing_extensions — مكتبة typing_extensions للغة APL للغة APL",
-  "description": "مكتبة typing_extensions للغة APL. كلمات عربية للغة APL تلف حزمة typing_extensions.",
-  "entry": "typing_extensions_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "typing_extensions"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "typing_extensions"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-typing_extensions"
+ "name": "typing_extensions",
+ "package": "typing_extensions",
+ "version": "1.0.0",
+ "title": "مكتبة typing_extensions للغة APL",
+ "description": "مكتبة typing_extensions للغة APL. كلمات عربية للغة APL تلف حزمة typing_extensions.",
+ "entry": "typing_extensions_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "typing_extensions"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "typing_extensions"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-typing_extensions"
 }
