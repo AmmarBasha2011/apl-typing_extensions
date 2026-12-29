@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة typing_extensions للغة APL
 
 مكتبة typing_extensions للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `typing_extensions`.
